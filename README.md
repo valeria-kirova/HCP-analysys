@@ -1,6 +1,6 @@
 # Code Notebooks for Brain State Classification Project
 
-In the **`code/code`** folder, you will find Jupyter notebooks that implement the analysis steps described in the paper:  
+In the **0`code/code`** folder, you will find Jupyter notebooks that implement the analysis steps described in the paper:  
 **"Classifying Task-Induced Brain States with Classical Machine Learning Methods: Insights from the Human Connectome Project"**.  
 
 ## Structure and Execution Order
